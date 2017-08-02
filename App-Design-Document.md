@@ -154,8 +154,7 @@ My application allows users to input selected activities or metrics on what they
 ### MVP Milestones
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
-#### Week 1
-_planning your app_
+#### Week 1: Planning application
     * Monday/Tuesday
         * 16 hours: Makeathon as practice for this project
     * Wednesday
@@ -169,8 +168,7 @@ _planning your app_
         * 3 hours: User Authentication with Firebase
         * 3 hours: User login persistence  
         * 1 hour: User testing
-#### Week 2
-_setting up core features_
+#### Week 2: Setting up core features
     * Monday
         * 3 hours: Build Tutorial/Profile VC 
         * 3 hours: Build Tab Bar VC 
@@ -186,9 +184,7 @@ _setting up core features_
     * Friday
         * 2 hours: Rescope project (is there anything I need to remove/change?
         * 1 hour: User Testing
-
-#### Week 3
-_finish core features_
+#### Week 3: Finish core features
     * Monday
         * 2 hours: Build pod cards
         * 3 hours: Build History VC (w/ Charts API)
@@ -202,9 +198,7 @@ _finish core features_
     * Friday
         * 2 hours: Rescope project (is there anything I need to remove/change?
         * 1 hour: User Testing
-
-#### Week 4
-_submitting to app store/polish_
+#### Week 4: Submitting to app store/polish
     * Monday
         * 4 hours: Read through app store guidelines, ensure app follows, get apple development account
         * 3 hours: App Icon
