@@ -194,7 +194,7 @@ My application allows users to input selected activities or metrics on what they
     * Wednesday
         * 4 hours: Build Profile class
     * Thursday
-        * 
+        * 7 hours: Work on flow of application and connection of classes to VCs
     * Friday
         * 2 hours: Rescope project (is there anything I need to remove/change?
         * 1 hour: User Testing
